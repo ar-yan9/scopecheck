@@ -1,9 +1,17 @@
 # ScopeCheck v0.2
 
+**Demo (real run in Chrome, 23 s):** a scan of one local port against the bundled lab server, then the open port with its HTTP observations: status line, unverified `Server` header and the missing security headers listed for review.
+
+https://github.com/user-attachments/assets/094527fd-fb97-4664-8493-5889f1fe3263
+
 Local-first defensive security workbench by Aryan. FastAPI + React, a bounded
 concurrent TCP engine and local SQLite report history. Inspect your own laptop
 or an explicitly authorized target. Observations are **not confirmed vulnerabilities**.
 This is a working learning project, not a complete pentest or production service.
+
+**Status:** v0.2, complete for its stated scope: a local-first defensive workbench and learning project, not a pentest service.
+**Stack:** FastAPI + uvicorn + psutil backend, React 19 + Vite 6 frontend, SQLite for report history, and a bounded concurrent TCP engine written in plain Python.
+**Tests:** 56 pytest tests and 5 frontend tests (vitest). CI is green on main.
 
 ## Windows quick start
 
